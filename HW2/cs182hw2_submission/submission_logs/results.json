@@ -1,0 +1,1 @@
+{"val_acc": 0.51, "test_acc": 0.495, "lr": 0.001, "num_epochs": 25, "batch_size": 128, "lr_decay": 0.96, "update_rule": "adam"}
